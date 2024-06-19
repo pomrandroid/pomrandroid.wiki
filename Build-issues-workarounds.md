@@ -1,5 +1,5 @@
 ### Java
-**NOTE: Building Pomrandroid on ARM or on Musl isn't supported yet due to this issue unless a way to build OpenJDK 6 is found**
+**NOTE: Building Pomrandroid on ARM or on Musl isn't supported yet due to this issue unless we get it building with OpenJDK 8**
 
 Download JDK 6 from Oracle's Java Archive Downloads or from [an mirror](https://github.com/pomrandroid/prebuilt/releases/tag/misc-stuff)
 
