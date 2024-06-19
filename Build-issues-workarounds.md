@@ -11,3 +11,6 @@ Then in your Pomrandroid root directory run ```export PATH="$HOME/jdk/jdk1.6.0_4
 
 ### Make
 Upgrade to Make 3.81 or just build Pomrandroid on an modern distribution like Ubuntu 22.04 like we do
+
+### Other
+Refer to Android's [Get Source](https://web.archive.org/web/20100503173626/http://source.android.com/download/) page
