@@ -1,7 +1,7 @@
 ### Java
 **NOTE: Building Pomrandroid on ARM or on Musl isn't supported yet due to this issue unless we get it building with OpenJDK 8**
 
-Download JDK 6 from Oracle's Java Archive Downloads or from [an mirror](https://github.com/pomrandroid/prebuilt/releases/tag/misc-stuff)
+Download JDK 6 **(use the 64 bit version if you're on x86_64)** from Oracle's Java Archive Downloads or from [an mirror](https://github.com/pomrandroid/prebuilt/releases/tag/misc-stuff)
 
 Create the "jdk" directory in your home using ```mkdir $HOME/jdk```
 
